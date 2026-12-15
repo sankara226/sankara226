@@ -1,13 +1,4 @@
-## Hi there 👋
-
-<!--
-*sankara226/sankara226** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collabor<p align="center"><img src="assets/banner.svg" alt="Hi, I'm Drake - AI automation, data analytics, AI implementation" width="100%"/></p>
+<p align="center"><img src="assets/banner.svg" alt="Hi, I'm Drake - AI automation, data analytics, AI implementation" width="100%"/></p>
 
 <p align="center"><img src="assets/skills.svg" width="100%" alt="Skills"/></p>
 
