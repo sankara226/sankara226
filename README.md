@@ -1,33 +1,29 @@
-<p align="center"><img src="assets/banner.svg" alt="Hi, I'm Drake - AI automation, data analytics, AI implementation" width="100%"/></p>
+<img src="assets/banner.svg" alt="Josué. Business & Data student, AI automation, analytics and implementation." width="100%"/>
 
-<p align="center"><img src="assets/skills.svg" width="100%" alt="Skills"/></p>
+### About
 
-## ▍ About
+I'm a business and data student (graduating 2027) on an apprenticeship in AI automation, data analytics and implementation. I learn tools by building them end to end: a small language model from scratch, a RAG assistant over PubMed, a pharmacovigilance explorer on 20M+ FDA reports. I'm working toward AI product, growth strategy and AI implementation roles.
 
-I'm a business student (class of 2027) doing an apprenticeship in **AI automation, data analytics and implementation**. I build things to understand them from the inside: a small LLM from scratch, a RAG assistant over PubMed, a pharmacovigilance explorer on 20M+ FDA reports.
+### Selected projects
 
-**Aiming at:** AI product management · growth strategy · AI implementation.
+<a href="https://github.com/sankara226/jay-mini-llm"><img src="assets/card-jay-mini-llm.svg" alt="jay-mini-llm: a 12.3M-parameter chat model built from scratch in PyTorch" width="100%"/></a>
+<a href="https://github.com/sankara226/medication-side-effect-explorer"><img src="assets/card-medication-side-effect-explorer.svg" alt="medication-side-effect-explorer: safety signals from 20M+ FDA adverse event reports" width="100%"/></a>
+<a href="https://github.com/sankara226/glp1-research-assistant"><img src="assets/card-glp1-research-assistant.svg" alt="glp1-research-assistant: RAG over 347 PubMed abstracts with cited answers" width="100%"/></a>
+<a href="https://github.com/sankara226/career-transition-job-scraper"><img src="assets/card-career-transition-job-scraper.svg" alt="career-transition-job-scraper: skill-gap analysis from live job postings" width="100%"/></a>
+<a href="https://github.com/sankara226/covid-xray-classifier"><img src="assets/card-covid-xray-classifier.svg" alt="covid-xray-classifier: chest X-ray classifier with a shortcut-learning audit" width="100%"/></a>
+<a href="https://github.com/sankara226/ai-paradox"><img src="assets/card-ai-paradox.svg" alt="ai-paradox: essay and survey on the AI disclosure penalty" width="100%"/></a>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+### Skills
 
-## ▍ Featured projects
+**Data:** Python, SQL, Pandas<br/>
+**AI:** PyTorch, RAG<br/>
+**Automation:** n8n, ETL pipelines<br/>
+**Tools:** Git, Colab, Gradio
 
-<p align="center">
-<a href="https://github.com/sankara226/jay-mini-llm"><img src="assets/card-jay-mini-llm.svg" width="49%" alt="jay-mini-llm"/></a>
-<a href="https://github.com/sankara226/medication-side-effect-explorer"><img src="assets/card-medication-side-effect-explorer.svg" width="49%" alt="medication-side-effect-explorer"/></a>
-<a href="https://github.com/sankara226/glp1-research-assistant"><img src="assets/card-glp1-research-assistant.svg" width="49%" alt="glp1-research-assistant"/></a>
-<a href="https://github.com/sankara226/career-transition-job-scraper"><img src="assets/card-career-transition-job-scraper.svg" width="49%" alt="career-transition-job-scraper"/></a>
-<a href="https://github.com/sankara226/covid-xray-classifier"><img src="assets/card-covid-xray-classifier.svg" width="49%" alt="covid-xray-classifier"/></a>
-<a href="https://github.com/sankara226/ai-paradox"><img src="assets/card-ai-paradox.svg" width="49%" alt="ai-paradox"/></a>
-</p>
+### Activity
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/sankara226/sankara226/output/github-snake-dark.svg" alt="Contribution graph with snake animation" width="100%"/>
 
-## ▍ Activity
+### Contact
 
-<p align="center"><img src="https://raw.githubusercontent.com/sankara226/sankara226/output/github-snake-dark.svg" alt="contribution snake" width="100%"/></p>
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sankara226&show_icons=true&theme=dark&bg_color=0a0a0a&border_color=333333&title_color=ffffff&icon_color=ffffff&text_color=cccccc" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sankara226&layout=compact&theme=dark&bg_color=0a0a0a&border_color=333333&title_color=ffffff&text_color=cccccc" alt="languages"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/josu%C3%A9-ou%C3%A9draogo-077a2a372)
